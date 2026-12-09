@@ -36,6 +36,11 @@ Sakarya Üniversitesi Bilgisayar Mühendisliği bölümünde öğrenim görüyor
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 8" />
+  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
@@ -45,6 +50,7 @@ Sakarya Üniversitesi Bilgisayar Mühendisliği bölümünde öğrenim görüyor
 
 | Proje | Teknolojiler | Açıklama |
 | --- | --- | --- |
+| [**erk-personal-dashboard**](https://github.com/aliselman24/erk-personal-dashboard) | `React 19` · `FastAPI` · `Electron` · `SQLite` · `Gemini AI` | Görev, not, takvim, Gmail, Google Takvim, GitHub/Kaggle ve yapay zeka asistanı içeren tam kapsamlı kişisel kontrol paneli |
 | [**veterinary-clinic-management**](https://github.com/aliselman24/veterinary-clinic-management) | `C#` · `ASP.NET Core MVC` · `EF Core 10` · `SQLite` | Rol tabanlı yetkilendirme, hekim müsaitliği, klinik ve evcil hayvan takibi sunan web uygulaması |
 | [**car-rental-sales-automation**](https://github.com/aliselman24/car-rental-sales-automation) | `C#` · `WinForms` · `.NET 10` · `PostgreSQL` | ACID transaction ve veritabanı loglama destekli araç kiralama ve satış masaüstü otomasyonu |
 | [**java-space-simulation**](https://github.com/aliselman24/java-space-simulation) | `Java` · `OOP` · `File I/O` | Gezegenlerin günlük saat akışına göre göreli zaman ve mürettebat yaşam döngüsü simülasyonu |
